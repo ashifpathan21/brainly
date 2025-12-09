@@ -1,0 +1,1 @@
+{"root":["./src/index.ts","./src/controllers/auth.ts","./src/middlewares/schemavalidator.ts","./src/models/contentmodel.ts","./src/models/tagmodel.ts","./src/models/usermodel.ts","./src/routes/auth.ts","./src/utils/dbconnect.ts"],"version":"5.9.3"}
